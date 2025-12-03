@@ -1,0 +1,9 @@
+{
+  "name": "MedicScan Pro",
+  "description": "Assistente avançado de gestão de medicamentos, leitura de receitas via IA, comparação de preços por geolocalização e bulário inteligente.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
